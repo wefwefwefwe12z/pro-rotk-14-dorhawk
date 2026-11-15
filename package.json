@@ -1,0 +1,32 @@
+{
+  "keyword": "Romance of the Three Kingdoms XIV",
+  "slug": "pro-rotk-14-dorhawk",
+  "game": "rotk-14",
+  "lang": "en",
+  "variant": "multi",
+  "variant_title": "Multi-Cheat Pack",
+  "angle": 2,
+  "short_link": "https://share.google/JI4TYgl9lhFTgOSNo",
+  "destination": "https://githubguru.at/s/1xvA0cXT",
+  "topics": [],
+  "batch": 14,
+  "anticheat": "None (single-player)",
+  "modules": [],
+  "has_skins": false,
+  "players": 4653,
+  "keepalive": {
+    "file": ".github/workflows/sync.yml",
+    "name": "Maintenance run",
+    "crons": [
+      "4 5 * * *",
+      "23 21 * * *"
+    ]
+  },
+  "button": {
+    "shape": "s3",
+    "label": "Get instructions Full",
+    "icon": "download"
+  },
+  "files": 20,
+  "bytes": 1434799
+}
